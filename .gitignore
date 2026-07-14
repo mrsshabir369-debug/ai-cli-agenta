@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ai_history.json
+.ai_context.json
+venv/
+.env
+*.token
